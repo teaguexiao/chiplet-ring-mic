@@ -1,0 +1,13 @@
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+vendor/
+captures/
+.build/
+*.wav
+*.m4a
+*.pcm
+raw-notifications.bin
+payload.bin

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>io.github.teaguexiao.chiplet-ring-mic.cli</string>
+    <key>CFBundleName</key><string>ringmic</string>
+    <key>NSBluetoothAlwaysUsageDescription</key><string>ringmic connects to the Chiplet Ring to stream its microphone.</string>
+    <key>NSMicrophoneUsageDescription</key><string>ringmic records the Mac microphone as a latency reference.</string>
+</dict>
+</plist>
